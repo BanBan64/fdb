@@ -1,0 +1,467 @@
+{
+  "_description": "Données d'exemple pour l'application de gestion des plannings DPS - Fêtes de Bayonne",
+  "_version": "1.0",
+  "_date": "2025-12",
+  
+  "departements": [
+    {"code": "64", "nom": "Pyrénées-Atlantiques", "km_aller": 0, "email_responsable": "pc64@protection-civile.org"},
+    {"code": "25", "nom": "Doubs", "km_aller": 915, "email_responsable": "melanie.richeton@doubs.protection-civile.org"},
+    {"code": "26", "nom": "Drôme", "km_aller": 728},
+    {"code": "31", "nom": "Haute-Garonne", "km_aller": 300},
+    {"code": "44", "nom": "Loire-Atlantique", "km_aller": 532, "email_responsable": "jeanpierre.giraudet@loire-atlantique.protection-civile.org"},
+    {"code": "49", "nom": "Maine-et-Loire", "km_aller": 589, "email_responsable": "luc.allard@maine-et-loire.protection-civile.org"},
+    {"code": "52", "nom": "Haute-Marne", "km_aller": 939, "email_responsable": "annie.laurent@protection-civile.org"},
+    {"code": "57", "nom": "Moselle", "km_aller": 1109},
+    {"code": "58", "nom": "Nièvre", "km_aller": 715, "email_responsable": "operationnel@nievre.protection-civile.org"},
+    {"code": "69", "nom": "Rhône", "km_aller": 736, "email_responsable": "rhone@protection-civile.org"},
+    {"code": "77", "nom": "Seine-et-Marne", "km_aller": 784},
+    {"code": "81", "nom": "Tarn", "km_aller": 379},
+    {"code": "82", "nom": "Tarn-et-Garonne", "km_aller": 348},
+    {"code": "85", "nom": "Vendée", "km_aller": 479, "email_responsable": "jeremyfabre@live.fr"},
+    {"code": "87", "nom": "Haute-Vienne", "km_aller": 406}
+  ],
+  
+  "competences": [
+    {"code": "CDD", "libelle": "Chef de Dispositif", "niveau_hierarchique": 1, "type": "operationnel"},
+    {"code": "CS", "libelle": "Chef de Secteur", "niveau_hierarchique": 2, "type": "operationnel"},
+    {"code": "CP", "libelle": "Chef de Poste", "niveau_hierarchique": 3, "type": "operationnel"},
+    {"code": "CE", "libelle": "Chef d'Équipe", "niveau_hierarchique": 4, "type": "operationnel"},
+    {"code": "PSE2", "libelle": "Équipier Secouriste", "niveau_hierarchique": 5, "type": "operationnel"},
+    {"code": "PSE1", "libelle": "Secouriste", "niveau_hierarchique": 6, "type": "operationnel"},
+    {"code": "LAT", "libelle": "Logisticien", "niveau_hierarchique": null, "type": "specialite"},
+    {"code": "OPC", "libelle": "Opérateur PC", "niveau_hierarchique": null, "type": "specialite"},
+    {"code": "Com", "libelle": "Photos/Vidéos Communication", "niveau_hierarchique": null, "type": "specialite"},
+    {"code": "IDE", "libelle": "Infirmier Diplômé d'État", "niveau_hierarchique": null, "type": "medical"},
+    {"code": "Méd", "libelle": "Médecin", "niveau_hierarchique": null, "type": "medical"},
+    {"code": "AEP1", "libelle": "Aide et Écoute Psychologique N1", "niveau_hierarchique": null, "type": "specialite"},
+    {"code": "AEP2", "libelle": "Aide et Écoute Psychologique N2", "niveau_hierarchique": null, "type": "specialite"},
+    {"code": "P.VPS", "libelle": "Permis VPS", "niveau_hierarchique": null, "type": "permis"},
+    {"code": "PES", "libelle": "Pilotage Embarcation de Sauvetage", "niveau_hierarchique": null, "type": "permis"},
+    {"code": "BNSSA", "libelle": "Brevet National Sécurité Sauvetage Aquatique", "niveau_hierarchique": null, "type": "diplome"}
+  ],
+  
+  "editions": [
+    {
+      "annee": 2025,
+      "nom": "Fêtes de Bayonne 2025",
+      "date_debut": "2025-07-09",
+      "date_fin": "2025-07-13",
+      "active": true,
+      "tarifs": {
+        "tarif_heure_is": 4.00,
+        "tarif_jour_vps": 290.00,
+        "tarif_jour_vtp": 100.00,
+        "tarif_jour_vl": 75.00,
+        "tarif_km": 0.50,
+        "km_locaux_vps_jour": 40,
+        "km_locaux_vtp_jour": 10
+      },
+      "durees_forfaitaires": {
+        "nuit": 11,
+        "jour_standard": 8,
+        "logistique_jour": 10,
+        "journee_enfants": 8,
+        "karrikaldi": 5,
+        "courses_vaches": 4,
+        "defile": 3,
+        "ouverture": 3,
+        "roi_leon": 2
+      },
+      "infos_pratiques": {
+        "telephone_astreinte": "07.66.24.16.41",
+        "indicatif_radio": "CHARLY 64",
+        "lieu_repas": "Réfectoire du Lycée",
+        "horaires_repas": "12h/14h et 18h30/19h45"
+      }
+    }
+  ],
+  
+  "vehicules_pc64": [
+    {"indicatif": "RHUNE", "type": "VPSP", "departement_code": "64"},
+    {"indicatif": "IPARLA", "type": "VPSP", "departement_code": "64"},
+    {"indicatif": "AYOUS", "type": "VPSP", "departement_code": "64"},
+    {"indicatif": "OSSAU", "type": "VPSP", "departement_code": "64"},
+    {"indicatif": "ASPE", "type": "VPSP", "departement_code": "64"}
+  ],
+  
+  "dps_types": {
+    "nuits": [
+      {
+        "nom": "NUIT 1",
+        "type": "NUIT",
+        "date": "2025-07-09",
+        "heure_rassemblement": "19:45",
+        "heure_debut": "20:00",
+        "heure_fin": "09:00",
+        "mineurs_autorises": false,
+        "secteurs": [
+          {
+            "nom": "COMMANDEMENT",
+            "postes": [
+              {"nom": "Chef de Dispositif", "competence_requise": "CDD"},
+              {"nom": "Chef de Dispositif Adjoint", "competence_requise": "CS"}
+            ]
+          },
+          {
+            "nom": "SECTEUR 1",
+            "postes": [
+              {"nom": "Chef d'équipe - Accueil Tri", "competence_requise": "CE"},
+              {"nom": "Equipier Secouriste - Petits Soins", "competence_requise": "PSE2"},
+              {"nom": "Equipier Secouriste - Petits Soins", "competence_requise": "PSE2"},
+              {"nom": "Chef d'équipe - Portail", "competence_requise": "CE"},
+              {"nom": "Equipier Secouriste - Portail", "competence_requise": "PSE2"}
+            ]
+          },
+          {
+            "nom": "SECTEUR 2",
+            "postes": [
+              {"nom": "Chef de Secteur", "competence_requise": "CS"},
+              {"nom": "Chef d'équipe", "competence_requise": "CE"},
+              {"nom": "Equipier Secouriste", "competence_requise": "PSE2"},
+              {"nom": "Equipier Secouriste", "competence_requise": "PSE2"},
+              {"nom": "Equipier Secouriste", "competence_requise": "PSE2"},
+              {"nom": "Equipier Secouriste", "competence_requise": "PSE2"},
+              {"nom": "Equipier Secouriste", "competence_requise": "PSE2"},
+              {"nom": "Equipier Secouriste", "competence_requise": "PSE2"}
+            ]
+          },
+          {
+            "nom": "EQUIPE LOGISTIQUE",
+            "postes": [
+              {"nom": "Logisticien", "competence_requise": "LAT"},
+              {"nom": "Logisticien", "competence_requise": "LAT"}
+            ]
+          },
+          {
+            "nom": "PRM",
+            "postes": [
+              {"nom": "Chef de Secteur", "competence_requise": "CS"},
+              {"nom": "Opérateur Radio", "competence_requise": "OPC"},
+              {"nom": "Opérateur Téléphone", "competence_requise": "OPC"}
+            ]
+          }
+        ],
+        "vps_template": {
+          "postes_par_vps": [
+            {"nom": "Chef d'équipe", "competence_requise": "CE"},
+            {"nom": "Chauffeur", "competence_requise": "PSE2", "necessite_permis_vps": true},
+            {"nom": "Equipier Secouriste", "competence_requise": "PSE2"},
+            {"nom": "Equipier Secouriste ou Secouriste", "competence_requise": "PSE1"}
+          ],
+          "nb_vps": 12,
+          "vps_crf": [5, 12]
+        }
+      }
+    ],
+    "jours": [
+      {
+        "nom": "OUVERTURE DES FETES",
+        "type": "JOUR",
+        "categorie": "Ouverture",
+        "date": "2025-07-09",
+        "heure_rassemblement": "16:00",
+        "heure_debut": "16:30",
+        "heure_fin": "19:30",
+        "mineurs_autorises": true,
+        "postes": [
+          {"nom": "Chef de Secteur", "competence_requise": "CS"},
+          {"nom": "Chef d'équipe", "competence_requise": "CE"},
+          {"nom": "Equipier Secouriste", "competence_requise": "PSE2"},
+          {"nom": "Equipier Secouriste", "competence_requise": "PSE2"},
+          {"nom": "Equipier Secouriste ou Secouriste", "competence_requise": "PSE1"},
+          {"nom": "Chef d'équipe", "competence_requise": "CE"},
+          {"nom": "Equipier Secouriste", "competence_requise": "PSE2"},
+          {"nom": "Equipier Secouriste", "competence_requise": "PSE2"},
+          {"nom": "Equipier Secouriste ou Secouriste", "competence_requise": "PSE1"},
+          {"nom": "Chef d'équipe VPS", "competence_requise": "CE"},
+          {"nom": "Chauffeur VPS", "competence_requise": "PSE2", "necessite_permis_vps": true},
+          {"nom": "Equipier Secouriste", "competence_requise": "PSE2"}
+        ]
+      },
+      {
+        "nom": "COURSES DE VACHES - Jeudi AM",
+        "type": "JOUR",
+        "categorie": "Courses de vaches",
+        "date": "2025-07-10",
+        "heure_rassemblement": "16:00",
+        "heure_debut": "16:30",
+        "heure_fin": "20:00",
+        "mineurs_autorises": true,
+        "secteurs": [
+          {
+            "nom": "EQUIPE PUBLIC",
+            "postes": [
+              {"nom": "Chef d'équipe - Equipe Public", "competence_requise": "CE"},
+              {"nom": "Equipier Secouriste - Equipe Public", "competence_requise": "PSE2"},
+              {"nom": "Equipier Secouriste - Equipe Public", "competence_requise": "PSE2"},
+              {"nom": "Equipier Secouriste ou Secouriste", "competence_requise": "PSE1"}
+            ]
+          },
+          {
+            "nom": "VIGIE",
+            "postes": [
+              {"nom": "Vigie - Observateur", "competence_requise": "PSE2"}
+            ]
+          },
+          {
+            "nom": "ARENE",
+            "postes": [
+              {"nom": "Chef d'équipe - Arène", "competence_requise": "CE", "necessite_volontaire_vac": true},
+              {"nom": "Equipier Secouriste - Arène", "competence_requise": "PSE2", "necessite_volontaire_vac": true},
+              {"nom": "Equipier Secouriste - Arène", "competence_requise": "PSE2", "necessite_volontaire_vac": true},
+              {"nom": "Equipier Secouriste - Arène", "competence_requise": "PSE2", "necessite_volontaire_vac": true},
+              {"nom": "Equipier Secouriste - Arène", "competence_requise": "PSE2", "necessite_volontaire_vac": true},
+              {"nom": "Equipier Secouriste - Arène", "competence_requise": "PSE2", "necessite_volontaire_vac": true},
+              {"nom": "Equipier Secouriste - Arène (Soins)", "competence_requise": "PSE2", "necessite_volontaire_vac": true},
+              {"nom": "Equipier Secouriste - Arène (Soins)", "competence_requise": "PSE2", "necessite_volontaire_vac": true},
+              {"nom": "Equipier Secouriste ou Secouriste", "competence_requise": "PSE1", "necessite_volontaire_vac": true}
+            ]
+          },
+          {
+            "nom": "VPS",
+            "postes": [
+              {"nom": "Chef d'équipe - VPS", "competence_requise": "CE"},
+              {"nom": "Chauffeur - VPS", "competence_requise": "PSE2", "necessite_permis_vps": true},
+              {"nom": "Equipier Secouriste ou Secouriste", "competence_requise": "PSE1"}
+            ]
+          }
+        ]
+      },
+      {
+        "nom": "REVEIL DU ROI LEON - Jeudi",
+        "type": "JOUR",
+        "categorie": "Roi Léon",
+        "date": "2025-07-10",
+        "heure_rassemblement": "11:30",
+        "heure_debut": "12:00",
+        "heure_fin": "14:00",
+        "mineurs_autorises": true,
+        "postes_template": {
+          "nb_equipes": 4,
+          "postes_par_equipe": [
+            {"nom": "Chef d'équipe", "competence_requise": "CE"},
+            {"nom": "Chauffeur", "competence_requise": "PSE2", "necessite_permis_vps": true},
+            {"nom": "Equipier Secouriste", "competence_requise": "PSE2"},
+            {"nom": "Equipier Secouriste ou Secouriste", "competence_requise": "PSE1"}
+          ]
+        }
+      },
+      {
+        "nom": "KARRIKALDI - Jeudi",
+        "type": "JOUR",
+        "categorie": "Karrikaldi",
+        "date": "2025-07-10",
+        "heure_rassemblement": "14:30",
+        "heure_debut": "15:00",
+        "heure_fin": "20:00",
+        "mineurs_autorises": true,
+        "postes": [
+          {"nom": "Chef d'équipe", "competence_requise": "CE"},
+          {"nom": "Chauffeur", "competence_requise": "PSE2", "necessite_permis_vps": true},
+          {"nom": "Equipier Secouriste", "competence_requise": "PSE2"},
+          {"nom": "Equipier Secouriste ou Secouriste", "competence_requise": "PSE1"},
+          {"nom": "Equipier Secouriste", "competence_requise": "PSE2"},
+          {"nom": "Equipier Secouriste ou Secouriste", "competence_requise": "PSE1"}
+        ]
+      },
+      {
+        "nom": "JOURNEE DES ENFANTS",
+        "type": "JOUR",
+        "categorie": "Journée des enfants",
+        "date": "2025-07-10",
+        "heure_rassemblement": "09:00",
+        "heure_debut": "09:30",
+        "heure_fin": "17:30",
+        "mineurs_autorises": true,
+        "postes": [
+          {"nom": "Chef de Poste", "competence_requise": "CP"},
+          {"nom": "Equipier Secouriste", "competence_requise": "PSE2"},
+          {"nom": "Equipier Secouriste", "competence_requise": "PSE2"},
+          {"nom": "Equipier Secouriste ou Secouriste", "competence_requise": "PSE1"},
+          {"nom": "Chef d'équipe VPS", "competence_requise": "CE"},
+          {"nom": "Chauffeur VPS", "competence_requise": "PSE2", "necessite_permis_vps": true},
+          {"nom": "Equipier Secouriste", "competence_requise": "PSE2"},
+          {"nom": "Equipier Secouriste ou Secouriste", "competence_requise": "PSE1"}
+        ]
+      },
+      {
+        "nom": "DPS JOUR IUT - Mercredi",
+        "type": "JOUR",
+        "categorie": "IUT",
+        "date": "2025-07-09",
+        "heure_rassemblement": "15:30",
+        "heure_debut": "16:00",
+        "heure_fin": "19:30",
+        "mineurs_autorises": true,
+        "postes": [
+          {"nom": "Chef d'équipe", "competence_requise": "CE"},
+          {"nom": "Chauffeur", "competence_requise": "PSE2", "necessite_permis_vps": true},
+          {"nom": "Equipier Secouriste", "competence_requise": "PSE2"},
+          {"nom": "Equipier Secouriste ou Secouriste", "competence_requise": "PSE1"}
+        ]
+      },
+      {
+        "nom": "DEFILE OFFICIEL",
+        "type": "JOUR",
+        "categorie": "Défilé",
+        "date": "2025-07-13",
+        "heure_rassemblement": "10:00",
+        "heure_debut": "10:30",
+        "heure_fin": "13:30",
+        "mineurs_autorises": true,
+        "postes": [
+          {"nom": "Chef d'équipe", "competence_requise": "CE"},
+          {"nom": "Chauffeur", "competence_requise": "PSE2", "necessite_permis_vps": true},
+          {"nom": "Equipier Secouriste", "competence_requise": "PSE2"},
+          {"nom": "Equipier Secouriste ou Secouriste", "competence_requise": "PSE1"},
+          {"nom": "Equipier Secouriste", "competence_requise": "PSE2"},
+          {"nom": "Equipier Secouriste ou Secouriste", "competence_requise": "PSE1"}
+        ]
+      }
+    ],
+    "logistique": {
+      "equipes": [
+        {
+          "nom": "Logistique Jour",
+          "horaire": "9h-19h",
+          "nb_personnes": 2
+        },
+        {
+          "nom": "Logistique Nuit",
+          "horaire": "19h-9h",
+          "nb_personnes": 2
+        }
+      ]
+    }
+  },
+  
+  "benevoles_exemple": [
+    {
+      "nom": "DAVANCAZE",
+      "prenom": "Alban",
+      "date_naissance": "1980-05-15",
+      "sexe": "H",
+      "departement_code": "64",
+      "competences": ["CDD", "CS", "CE", "PSE2", "P.VPS"],
+      "volontaire_log": false,
+      "volontaire_vac": false
+    },
+    {
+      "nom": "MAZIMANN",
+      "prenom": "Pierre",
+      "date_naissance": "1987-09-20",
+      "sexe": "H",
+      "departement_code": "25",
+      "competences": ["CDD", "CS", "CP", "CE", "PSE2", "P.VPS", "LAT"],
+      "volontaire_log": false,
+      "volontaire_vac": true
+    },
+    {
+      "nom": "LAURENT",
+      "prenom": "Annie",
+      "date_naissance": "1955-09-16",
+      "sexe": "F",
+      "departement_code": "52",
+      "competences": ["CDD", "CS", "CP", "CE", "PSE2"],
+      "volontaire_log": false,
+      "volontaire_vac": false
+    },
+    {
+      "nom": "GARNIER",
+      "prenom": "Clotilde",
+      "date_naissance": "1990-03-22",
+      "sexe": "F",
+      "departement_code": "69",
+      "competences": ["CE", "PSE2"],
+      "volontaire_log": false,
+      "volontaire_vac": true
+    },
+    {
+      "nom": "HAMELIN",
+      "prenom": "Ilona",
+      "date_naissance": "2006-02-24",
+      "sexe": "F",
+      "departement_code": "49",
+      "competences": ["PSE2"],
+      "volontaire_log": false,
+      "volontaire_vac": false,
+      "_note": "MINEURE - ne peut pas faire les nuits"
+    },
+    {
+      "nom": "DURY",
+      "prenom": "Paul",
+      "date_naissance": "1995-08-10",
+      "sexe": "H",
+      "departement_code": "69",
+      "competences": ["CE", "PSE2", "P.VPS"],
+      "volontaire_log": false,
+      "volontaire_vac": true
+    }
+  ],
+  
+  "users": [
+    {
+      "email": "admin@pc64.org",
+      "nom": "DAVANCAZE",
+      "prenom": "Alban",
+      "role": "admin"
+    },
+    {
+      "email": "adjoint1@pc64.org",
+      "nom": "ROBERT",
+      "prenom": "Françoise",
+      "role": "adjoint"
+    },
+    {
+      "email": "lecteur@pc64.org",
+      "nom": "LECTEUR",
+      "prenom": "Test",
+      "role": "lecteur"
+    }
+  ],
+  
+  "inscription_exemple": {
+    "departement_code": "69",
+    "nom_demandeur": "Clémentine Charveriat",
+    "email_demandeur": "rhone@protection-civile.org",
+    "numero_eprotec": "1445099",
+    "jour_arrivee": "Le jour même (mercredi 09/07) avant 16h",
+    "nb_vps": 1,
+    "nb_vtp": 0,
+    "benevoles": [
+      {
+        "nom": "Garnier",
+        "prenom": "Clotilde",
+        "est_chef_detachement": true,
+        "dispo_mercredi": true,
+        "dispo_jeudi": true,
+        "dispo_vendredi": true,
+        "dispo_samedi": true,
+        "dispo_dimanche": true,
+        "volontaire_vac": true
+      },
+      {
+        "nom": "Froissard",
+        "prenom": "Dimitri",
+        "est_chef_detachement": false,
+        "dispo_mercredi": true,
+        "dispo_jeudi": true,
+        "dispo_vendredi": true,
+        "dispo_samedi": true,
+        "dispo_dimanche": true,
+        "volontaire_vac": true
+      },
+      {
+        "nom": "Dury",
+        "prenom": "Paul",
+        "est_chef_detachement": false,
+        "dispo_mercredi": true,
+        "dispo_jeudi": true,
+        "dispo_vendredi": true,
+        "dispo_samedi": true,
+        "dispo_dimanche": true,
+        "volontaire_vac": true
+      }
+    ]
+  }
+}

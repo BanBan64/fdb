@@ -1,0 +1,803 @@
+/**
+ * FDB - Fetes de Bayonne - Theme CSS
+ * Theme bleu Protection Civile
+ */
+
+/* ============================================================
+   CSS Variables - Theme Protection Civile Bleu
+   ============================================================ */
+:root {
+    /* Couleurs principales */
+    --fdb-blue: #004080;
+    --fdb-blue-light: #0066cc;
+    --fdb-blue-dark: #002d5a;
+    --fdb-orange: #F08700;
+    --fdb-white: #FFFFFF;
+
+    /* Couleurs de fond (theme sombre) */
+    --fdb-dark-bg: #1a1d23;
+    --fdb-dark-card: #252932;
+    --fdb-dark-hover: #2d3139;
+    --fdb-border: #3a3f4b;
+
+    /* Couleurs de texte */
+    --fdb-text: #e4e6eb;
+    --fdb-text-muted: #a8adb8;
+    --fdb-text-dark: #1a1d23;
+
+    /* Couleurs d'etat */
+    --fdb-success: #28a745;
+    --fdb-warning: #ffc107;
+    --fdb-danger: #dc3545;
+    --fdb-info: #17a2b8;
+
+    /* Dimensions */
+    --fdb-sidebar-width: 220px;
+    --fdb-topbar-height: 60px;
+
+    /* Typographie */
+    --fdb-font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* ============================================================
+   Base Styles
+   ============================================================ */
+* {
+    box-sizing: border-box;
+}
+
+body.fdb-theme {
+    font-family: var(--fdb-font-family);
+    background-color: var(--fdb-dark-bg);
+    color: var(--fdb-text);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+a {
+    color: var(--fdb-blue-light);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--fdb-orange);
+}
+
+/* ============================================================
+   Sidebar
+   ============================================================ */
+.fdb-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: var(--fdb-sidebar-width);
+    height: 100vh;
+    background: linear-gradient(180deg, var(--fdb-blue-dark) 0%, var(--fdb-blue) 100%);
+    overflow-y: auto;
+    z-index: 1000;
+}
+
+.fdb-sidebar-header {
+    padding: 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.fdb-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--fdb-white);
+    font-size: 22px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.fdb-logo i {
+    font-size: 24px;
+    color: var(--fdb-orange);
+}
+
+.fdb-logo:hover {
+    color: var(--fdb-white);
+}
+
+.fdb-subtitle {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.6);
+    margin-top: 4px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Navigation */
+.fdb-nav {
+    padding: 12px 0;
+}
+
+.fdb-nav-section {
+    margin-bottom: 12px;
+}
+
+.fdb-nav-section-title {
+    padding: 8px 16px;
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.fdb-nav-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 16px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.fdb-nav-item:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--fdb-white);
+}
+
+.fdb-nav-item.active {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: var(--fdb-white);
+    border-left: 3px solid var(--fdb-orange);
+}
+
+.fdb-nav-item i {
+    font-size: 16px;
+    width: 20px;
+    text-align: center;
+}
+
+/* ============================================================
+   Main Content Area
+   ============================================================ */
+.fdb-main {
+    margin-left: var(--fdb-sidebar-width);
+    min-height: 100vh;
+}
+
+/* Topbar */
+.fdb-topbar {
+    position: sticky;
+    top: 0;
+    height: var(--fdb-topbar-height);
+    background-color: var(--fdb-dark-card);
+    border-bottom: 1px solid var(--fdb-border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px;
+    z-index: 100;
+}
+
+.fdb-topbar-left {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.fdb-page-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--fdb-white);
+    margin: 0;
+}
+
+.fdb-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--fdb-text-muted);
+}
+
+.fdb-breadcrumb a {
+    color: var(--fdb-text-muted);
+}
+
+.fdb-breadcrumb a:hover {
+    color: var(--fdb-blue-light);
+}
+
+.fdb-breadcrumb-sep {
+    color: var(--fdb-text-muted);
+    opacity: 0.5;
+}
+
+.fdb-topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.fdb-user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.fdb-user-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--fdb-blue) 0%, var(--fdb-blue-light) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--fdb-white);
+}
+
+.fdb-user-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.fdb-user-name {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--fdb-text);
+}
+
+.fdb-user-role {
+    font-size: 11px;
+    color: var(--fdb-text-muted);
+}
+
+/* Content Area */
+.fdb-content {
+    padding: 24px;
+}
+
+/* ============================================================
+   Cards
+   ============================================================ */
+.fdb-card {
+    background-color: var(--fdb-dark-card);
+    border: 1px solid var(--fdb-border);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.fdb-card-header {
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--fdb-border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.fdb-card-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--fdb-white);
+    margin: 0;
+}
+
+.fdb-card-body {
+    padding: 20px;
+}
+
+.fdb-card-footer {
+    padding: 16px 20px;
+    border-top: 1px solid var(--fdb-border);
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+/* ============================================================
+   Stats Cards
+   ============================================================ */
+.fdb-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.fdb-stat-card {
+    background-color: var(--fdb-dark-card);
+    border: 1px solid var(--fdb-border);
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.fdb-stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.fdb-stat-icon.blue {
+    background-color: rgba(0, 64, 128, 0.2);
+    color: var(--fdb-blue-light);
+}
+
+.fdb-stat-icon.orange {
+    background-color: rgba(240, 135, 0, 0.2);
+    color: var(--fdb-orange);
+}
+
+.fdb-stat-icon.green {
+    background-color: rgba(40, 167, 69, 0.2);
+    color: var(--fdb-success);
+}
+
+.fdb-stat-icon.red {
+    background-color: rgba(220, 53, 69, 0.2);
+    color: var(--fdb-danger);
+}
+
+.fdb-stat-content {
+    flex: 1;
+}
+
+.fdb-stat-value {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--fdb-white);
+    line-height: 1;
+}
+
+.fdb-stat-label {
+    font-size: 13px;
+    color: var(--fdb-text-muted);
+    margin-top: 4px;
+}
+
+/* ============================================================
+   Buttons
+   ============================================================ */
+.fdb-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 500;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+
+.fdb-btn-primary {
+    background-color: var(--fdb-blue);
+    color: var(--fdb-white);
+}
+
+.fdb-btn-primary:hover {
+    background-color: var(--fdb-blue-light);
+    color: var(--fdb-white);
+}
+
+.fdb-btn-success {
+    background-color: var(--fdb-success);
+    color: var(--fdb-white);
+}
+
+.fdb-btn-success:hover {
+    background-color: #218838;
+    color: var(--fdb-white);
+}
+
+.fdb-btn-danger {
+    background-color: var(--fdb-danger);
+    color: var(--fdb-white);
+}
+
+.fdb-btn-danger:hover {
+    background-color: #c82333;
+    color: var(--fdb-white);
+}
+
+.fdb-btn-warning {
+    background-color: var(--fdb-warning);
+    color: var(--fdb-text-dark);
+}
+
+.fdb-btn-warning:hover {
+    background-color: #e0a800;
+    color: var(--fdb-text-dark);
+}
+
+.fdb-btn-outline {
+    background-color: transparent;
+    border: 1px solid var(--fdb-border);
+    color: var(--fdb-text);
+}
+
+.fdb-btn-outline:hover {
+    background-color: var(--fdb-dark-hover);
+    border-color: var(--fdb-blue-light);
+    color: var(--fdb-blue-light);
+}
+
+.fdb-btn-sm {
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+.fdb-btn-lg {
+    padding: 12px 24px;
+    font-size: 15px;
+}
+
+/* ============================================================
+   Tables
+   ============================================================ */
+.fdb-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.fdb-table th,
+.fdb-table td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--fdb-border);
+}
+
+.fdb-table th {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--fdb-text-muted);
+    background-color: rgba(0, 0, 0, 0.15);
+}
+
+.fdb-table td {
+    font-size: 13px;
+    color: var(--fdb-text);
+}
+
+.fdb-table tbody tr:hover {
+    background-color: var(--fdb-dark-hover);
+}
+
+.fdb-table-actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* ============================================================
+   Badges
+   ============================================================ */
+.fdb-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.fdb-badge-primary {
+    background-color: rgba(0, 64, 128, 0.2);
+    color: var(--fdb-blue-light);
+}
+
+.fdb-badge-success {
+    background-color: rgba(40, 167, 69, 0.2);
+    color: var(--fdb-success);
+}
+
+.fdb-badge-warning {
+    background-color: rgba(255, 193, 7, 0.2);
+    color: var(--fdb-warning);
+}
+
+.fdb-badge-danger {
+    background-color: rgba(220, 53, 69, 0.2);
+    color: var(--fdb-danger);
+}
+
+.fdb-badge-info {
+    background-color: rgba(23, 162, 184, 0.2);
+    color: var(--fdb-info);
+}
+
+.fdb-badge-secondary {
+    background-color: rgba(108, 117, 125, 0.2);
+    color: var(--fdb-text-muted);
+}
+
+/* ============================================================
+   Alerts
+   ============================================================ */
+.fdb-alert {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.fdb-alert-success {
+    background-color: rgba(40, 167, 69, 0.15);
+    border: 1px solid var(--fdb-success);
+    color: var(--fdb-success);
+}
+
+.fdb-alert-danger {
+    background-color: rgba(220, 53, 69, 0.15);
+    border: 1px solid var(--fdb-danger);
+    color: var(--fdb-danger);
+}
+
+.fdb-alert-warning {
+    background-color: rgba(255, 193, 7, 0.15);
+    border: 1px solid var(--fdb-warning);
+    color: var(--fdb-warning);
+}
+
+.fdb-alert-info {
+    background-color: rgba(23, 162, 184, 0.15);
+    border: 1px solid var(--fdb-info);
+    color: var(--fdb-info);
+}
+
+.fdb-alert-close {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: inherit;
+    opacity: 0.7;
+    font-size: 16px;
+}
+
+.fdb-alert-close:hover {
+    opacity: 1;
+}
+
+/* ============================================================
+   Forms
+   ============================================================ */
+.fdb-form-group {
+    margin-bottom: 16px;
+}
+
+.fdb-label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--fdb-text);
+}
+
+.fdb-label.required::after {
+    content: ' *';
+    color: var(--fdb-danger);
+}
+
+.fdb-input,
+.fdb-select,
+.fdb-textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+    background-color: var(--fdb-dark-bg);
+    border: 1px solid var(--fdb-border);
+    border-radius: 6px;
+    color: var(--fdb-text);
+    transition: border-color 0.2s ease;
+}
+
+.fdb-input:focus,
+.fdb-select:focus,
+.fdb-textarea:focus {
+    outline: none;
+    border-color: var(--fdb-blue-light);
+}
+
+.fdb-input::placeholder {
+    color: var(--fdb-text-muted);
+}
+
+.fdb-select {
+    cursor: pointer;
+}
+
+.fdb-textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.fdb-checkbox-label,
+.fdb-radio-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.fdb-form-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+/* ============================================================
+   Planning Grid (pour drag & drop)
+   ============================================================ */
+.fdb-planning-grid {
+    display: grid;
+    gap: 2px;
+    background-color: var(--fdb-border);
+    border: 1px solid var(--fdb-border);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.fdb-planning-header {
+    background-color: var(--fdb-blue-dark);
+    color: var(--fdb-white);
+    padding: 12px 16px;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.fdb-planning-cell {
+    background-color: var(--fdb-dark-card);
+    padding: 8px;
+    min-height: 60px;
+    transition: background-color 0.2s ease;
+}
+
+.fdb-planning-cell:hover {
+    background-color: var(--fdb-dark-hover);
+}
+
+.fdb-planning-cell.drop-zone {
+    border: 2px dashed var(--fdb-blue-light);
+}
+
+.fdb-planning-cell.drop-active {
+    background-color: rgba(0, 102, 204, 0.2);
+}
+
+/* Carte benevole draggable */
+.fdb-benevole-card {
+    background-color: var(--fdb-dark-bg);
+    border: 1px solid var(--fdb-border);
+    border-radius: 6px;
+    padding: 8px 10px;
+    cursor: grab;
+    transition: all 0.2s ease;
+}
+
+.fdb-benevole-card:hover {
+    border-color: var(--fdb-blue-light);
+    transform: translateY(-1px);
+}
+
+.fdb-benevole-card.dragging {
+    opacity: 0.5;
+    cursor: grabbing;
+}
+
+.fdb-benevole-card .name {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--fdb-white);
+}
+
+.fdb-benevole-card .dept {
+    font-size: 10px;
+    color: var(--fdb-text-muted);
+}
+
+.fdb-benevole-card .competences {
+    font-size: 10px;
+    color: var(--fdb-blue-light);
+    margin-top: 4px;
+}
+
+/* Poste vide */
+.fdb-poste-vide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    min-height: 50px;
+    border: 2px dashed var(--fdb-border);
+    border-radius: 6px;
+    color: var(--fdb-text-muted);
+    font-size: 12px;
+}
+
+.fdb-poste-vide.alerte {
+    border-color: var(--fdb-danger);
+    color: var(--fdb-danger);
+}
+
+/* ============================================================
+   Empty State
+   ============================================================ */
+.fdb-empty-state {
+    text-align: center;
+    padding: 48px 24px;
+}
+
+.fdb-empty-state i {
+    font-size: 48px;
+    color: var(--fdb-text-muted);
+    margin-bottom: 16px;
+}
+
+.fdb-empty-state h3 {
+    font-size: 18px;
+    color: var(--fdb-text);
+    margin: 0 0 8px 0;
+}
+
+.fdb-empty-state p {
+    font-size: 14px;
+    color: var(--fdb-text-muted);
+    margin: 0 0 24px 0;
+}
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+@media (max-width: 992px) {
+    .fdb-sidebar {
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+    }
+
+    .fdb-sidebar.open {
+        transform: translateX(0);
+    }
+
+    .fdb-main {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .fdb-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .fdb-form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .fdb-topbar {
+        padding: 0 16px;
+    }
+
+    .fdb-content {
+        padding: 16px;
+    }
+
+    .fdb-user-details {
+        display: none;
+    }
+}

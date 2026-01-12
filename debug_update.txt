@@ -1,0 +1,20 @@
+2025-12-22 13:46:16
+SQL: UPDATE fdb_editions SET annee = ?, nom = ?, date_debut = ?, date_fin = ?, tarif_heure_is = ?, tarif_jour_vps = ?, tarif_jour_vtp = ?, tarif_jour_vl = ?, tarif_km = ?, km_locaux_vps_jour = ?, km_locaux_vtp_jour = ?, updated_at = NOW() WHERE id = ?
+Values: Array
+(
+    [0] => 2026
+    [1] => Fêtes de Bayonne 2026
+    [2] => 2026-07-15
+    [3] => 2026-07-20
+    [4] => 4
+    [5] => 290
+    [6] => 100
+    [7] => 75
+    [8] => 0.5
+    [9] => 40
+    [10] => 10
+    [11] => 1
+)
+
+Edition ID: 1
+Result (rows affected): 1
